@@ -1,12 +1,17 @@
-# Portfolio
+# yohub98.github.io
 
-Personal portfolio site hosted on GitHub Pages at https://yohub98.github.io
+Personal portfolio of **Yogeshwar Gopal**, robotics engineer (M.S. Robotics, University at Buffalo).
+Live at https://yohub98.github.io
 
-All text, photos, links and videos are placeholders.
+Plain HTML/CSS/JS, with no build step.
 
-## Where to edit
-- `index.html`: hero, about, publications, timeline, skills, contact text
-- `assets/data.js`: project cards and gallery photos
-- `assets/style.css`: colors and layout (theme colors are at the top)
-- `resume.pdf`: replace with your résumé
-- `images/`: put your own photos here and reference them as `images/your-photo.jpg`
+- `index.html`: page structure and static sections (hero, featured project, education, skills, awards, contact)
+- `assets/data.js`: project cards, project detail text and the experience timeline (edit here to add projects)
+- `assets/main.js`: interactions and the potential-field planner in the hero
+- `assets/style.css`: design tokens (colors and fonts) at the top, light and dark themes
+- `media/`: compressed demo clips (H.264, ~1 MB each) and photos
+
+Project code lives in separate repositories:
+[uav-tracking-airsim-rl](https://github.com/YoHub98/uav-tracking-airsim-rl) ·
+[rl-control-experiments](https://github.com/YoHub98/rl-control-experiments) ·
+[f1-lap-time-controller](https://github.com/YoHub98/f1-lap-time-controller)

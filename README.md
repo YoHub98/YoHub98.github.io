@@ -14,4 +14,5 @@ Plain HTML/CSS/JS, with no build step.
 Project code lives in separate repositories:
 [uav-tracking-airsim-rl](https://github.com/YoHub98/uav-tracking-airsim-rl) ·
 [rl-control-experiments](https://github.com/YoHub98/rl-control-experiments) ·
-[f1-lap-time-controller](https://github.com/YoHub98/f1-lap-time-controller)
+[f1-lap-time-controller](https://github.com/YoHub98/f1-lap-time-controller) ·
+[ros-robotics-algorithms](https://github.com/YoHub98/ros-robotics-algorithms)
